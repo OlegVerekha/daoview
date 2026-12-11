@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAO VIEW — Ясные просторы | Ретритный центр над рекой Воронеж</title>
+   <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#" class="brand">
+      <div class="dao-stamp">道</div>
+      <span class="brand-name">DAO VIEW</span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#about">Об усадьбе</a>
+      <a href="#prices">Форматы и цены</a>
+      <a href="#rooms">Проживание</a>
+      <a href="#practices">Практики</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#road">Как доехать</a>
+    </nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="toggleMenu()">Об усадьбе</a>
+    <a href="#prices" onclick="toggleMenu()">Форматы и цены</a>
+    <a href="#rooms" onclick="toggleMenu()">Проживание</a>
+    <a href="#practices" onclick="toggleMenu()">Практики</a>
+    <a href="#reviews" onclick="toggleMenu()">Отзывы</a>
+    <a href="#calc" onclick="toggleMenu()">Калькулятор</a>
+    <a href="#road" onclick="toggleMenu()">Как доехать</a>
+  </div>
+
+  <section class="hero">
+    <div class="hero-box">
+      <span class="hero-pill">50 км от Воронежа · д. Писаревка · Высокий берег реки</span>
+      <h1>DAO VIEW — Ясные просторы</h1>
+      <p>Ретритный центр Олега Верехи. Тишина соснового бора, панорама реки Воронеж, глубокие практики цигун и тайцзицюань 13 движений, баня на дровах и живое общение.</p>
+      <div class="btn-row">
+        <a href="#calc" class="btn-terra">Рассчитать поездку</a>
+        <a href="#prices" class="btn-ghost">Смотреть форматы 2026</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-sec">
+    <div class="wrap stats-grid">
+      <div><div class="stat-num">34</div><div class="stat-lbl">года практики и преподавания в системе Syn.Dao</div></div>
+      <div><div class="stat-num">50 км</div><div class="stat-lbl">от Воронежа по трассе М4 «Дон»</div></div>
+      <div><div class="stat-num">500 м</div><div class="stat-lbl">до песчаного берега реки Воронеж</div></div>
+      <div><div class="stat-num">4,8</div><div class="stat-lbl">оценка гостей на Яндекс Картах</div></div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about-grid">
+    <div class="about-text">
+      <span class="kicker kicker-terracotta">О пространстве</span>
+      <h2>Место, где мысли становятся тише</h2>
+      <p>DAO VIEW — это загородный бревенчатый дом на высоком берегу реки Воронеж в деревне Писаревка, созданный для перезагрузки без городского шума, суеты и спешки.</p>
+      <p>Здесь можно приехать на один день или остаться на несколько суток: заниматься утренним цигун на веранде с видом на просторы, парить тело в бане на дровах, пить китайский чай и возвращать внутреннюю опору.</p>
+      <div class="owner-sign">Олег Вереха · Основатель и мастер</div>
+    </div>
+    <div class="about-visual">
+      <img class="about-main-img" src="images/about.jpg" alt="Усадьба DAO VIEW на берегу реки Воронеж">
+      <div class="about-badge-card">
+         <img src="images/plaque.jpg" alt="Цигун Тайчи Дао" style="width:100%; display:block; border-radius:3px;">
+
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="prices-sec">
+    <div class="wrap">
+      <span class="kicker" style="color:rgba(255,255,255,0.85);">Сезон 2026</span>
+      <h2>Три формата отдыха</h2>
+      <div class="format-tabs">
+        <button class="f-tab active" onclick="openTab(0, this)">1. Ретриты с практиками</button>
+        <button class="f-tab" onclick="openTab(1, this)">2. Тихий отдых в доме</button>
+        <button class="f-tab" onclick="openTab(2, this)">3. Зима под ключ</button>
+      </div>
+      <div class="format-panel active">
+        <p class="format-lead">Полное погружение: проживание, вегетарианское питание, утренние и вечерние практики с Мастером, чайные церемонии.</p>
+        <div class="price-row"><div class="price-row-title"><strong>Ретрит-день (10:00–18:00)</strong><span class="price-row-sub">Без ночёвки: практики, обед, чайная церемония</span></div><div class="price-row-val">5 500 ₽ / чел.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Ретрит 1 ночь / 2 дня</strong><span class="price-row-sub">Проживание, 3-разовое питание, полная программа</span></div><div class="price-row-val">8 500 ₽ / чел.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Ретрит 2 ночи / 3 дня</strong><span class="price-row-sub">Оптимальный формат выходного дня</span></div><div class="price-row-val">12 500 ₽ / чел.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Ретрит 3 ночи / 4 дня</strong><span class="price-row-sub">Глубокая перезагрузка и выравнивание состояния</span></div><div class="price-row-val">17 700 ₽ / чел.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Ретрит 5 ночей / 6 дней</strong><span class="price-row-sub">Максимальное восстановление тела и сознания</span></div><div class="price-row-val">27 500 ₽ / чел.</div></div>
+        <a href="#calc" class="btn-dark-solid">Рассчитать в калькуляторе</a>
+      </div>
+      <div class="format-panel">
+        <p class="format-lead">Аренда комнат или всего дома для спокойного отдыха на природе без обязательной программы. Минимум 2 суток.</p>
+        <div class="price-row"><div class="price-row-title"><strong>Комната «Видовая»</strong><span class="price-row-sub">Панорамный вид на реку, 2–3 гостя</span></div><div class="price-row-val">4 900 ₽ / сут.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Комната «Уютная»</strong><span class="price-row-sub">Тёплый деревянный интерьер, 2 гостя</span></div><div class="price-row-val">6 900 ₽ / сут.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Комната «Винтажная»</strong><span class="price-row-sub">Просторный номер с атмосферой усадьбы, до 3 гостей</span></div><div class="price-row-val">8 400 ₽ / сут.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Весь дом целиком</strong><span class="price-row-sub">Для вашей компании или семьи (до 10 человек)</span></div><div class="price-row-val">11 500 ₽ / сут.</div></div>
+        <a href="#calc" class="btn-dark-solid">Рассчитать проживание</a>
+      </div>
+      <div class="format-panel">
+        <p class="format-lead">Специальное предложение холодного сезона: тёплый дом с камином, баня и домашнее питание.</p>
+        <div class="price-row"><div class="price-row-title"><strong>Зима под ключ с питанием</strong><span class="price-row-sub">Проживание в тёплой комнате + 3-разовое домашнее питание</span></div><div class="price-row-val">6 900 ₽ / сут.</div></div>
+        <a href="#calc" class="btn-dark-solid">Забронировать зимний отдых</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="rooms" class="wrap">
+    <span class="kicker kicker-terracotta">Бревенчатый дом</span>
+    <h2>Комнаты и пространство дома</h2>
+    <div class="rooms-grid">
+      <div class="room-card">
+        <div class="card-slider" data-folder="room-view">
+          <img src="images/room-view/1.jpg" alt="Комната Видовая">
+          <button class="c-arrow c-prev" onclick="slideCard('room-view', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('room-view', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 4</span>
+        </div>
+        <div class="room-cap">2–3 гостя</div>
+        <h3>Видовая</h3>
+        <p>Окна выходят прямо на реку и бесконечные просторы. Много света, воздуха и авторские детали.</p>
+      </div>
+
+      <div class="room-card">
+        <div class="card-slider" data-folder="room-cozy">
+          <img src="images/room-cozy/1.jpg" alt="Комната Уютная">
+          <button class="c-arrow c-prev" onclick="slideCard('room-cozy', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('room-cozy', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 6</span>
+        </div>
+        <div class="room-cap">2 гостя</div>
+        <h3>Уютная</h3>
+        <p>Камерная комната из натурального дерева с артефактами из путешествий для глубокого, спокойного сна.</p>
+      </div>
+
+      <div class="room-card">
+        <div class="card-slider" data-folder="room-vintage">
+          <img src="images/room-vintage/1.jpg" alt="Комната Винтажная">
+          <button class="c-arrow c-prev" onclick="slideCard('room-vintage', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('room-vintage', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 15</span>
+        </div>
+        <div class="room-cap">До 3 гостей</div>
+        <h3>Винтажная</h3>
+        <p>Просторный номер с выходом на террасу, антикварными предметами и атмосферой старой усадьбы.</p>
+      </div>
+
+      <div class="room-card">
+        <div class="card-slider" data-folder="house">
+          <img src="images/house/1.jpg" alt="Весь дом DAO VIEW">
+          <button class="c-arrow c-prev" onclick="slideCard('house', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('house', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 12</span>
+        </div>
+        <div class="room-cap">До 10 гостей</div>
+        <h3>Весь дом и интерьеры</h3>
+        <p>Закрытый формат для вашей семьи, друзей или ретрита. Скульптуры из Китая и Индии, резьба по дереву.</p>
+      </div>
+
+      <div class="room-card">
+        <div class="card-slider" data-folder="fireplace">
+          <img src="images/fireplace/1.jpg" alt="Каминная зона">
+          <button class="c-arrow c-prev" onclick="slideCard('fireplace', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('fireplace', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 7</span>
+        </div>
+        <div class="room-cap">Цокольный этаж</div>
+        <h3>Каминная зала</h3>
+        <p>Живой огонь для тёплых вечерних бесед, чайных церемоний и отдыха в прохладную погоду.</p>
+      </div>
+
+      <div class="room-card">
+        <div class="card-slider" data-folder="bathroom">
+          <img src="images/bathroom/1.jpg" alt="Санузел и душевая">
+          <button class="c-arrow c-prev" onclick="slideCard('bathroom', -1)" aria-label="Назад">←</button>
+          <button class="c-arrow c-next" onclick="slideCard('bathroom', 1)" aria-label="Вперёд">→</button>
+          <span class="c-count">1 / 7</span>
+        </div>
+        <div class="room-cap">Удобства в доме</div>
+        <h3>Ванная комната</h3>
+        <p>Чистый, тёплый и полностью оборудованный санузел с душевой зоной и горячей водой.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="included-sec">
+    <div class="wrap">
+      <span class="kicker kicker-dark">Забота о деталях</span>
+      <h2>Что включено</h2>
+      <div class="inc-list">
+        <div class="inc-item"><span class="cn-num">一</span><span>Проживание в тёплом бревенчатом доме с видом на реку</span></div>
+        <div class="inc-item"><span class="cn-num">二</span><span>Вкусное домашнее вегетарианское или традиционное питание (в ретритных пакетах)</span></div>
+        <div class="inc-item"><span class="cn-num">三</span><span>Чайные церемонии с коллекционными китайскими сортами</span></div>
+        <div class="inc-item"><span class="cn-num">四</span><span>Просторная веранда и зал для практик, коврики и пледы</span></div>
+        <div class="inc-item"><span class="cn-num">五</span><span>Парковка на закрытой территории усадьбы</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-gallery-sec">
+    <div class="wrap">
+      <span class="kicker kicker-gold">Пространство вокруг</span>
+      <h2>Территория</h2>
+      <div class="cards-scroll">
+        <div class="ter-card">
+          <div class="card-slider" data-folder="views">
+            <img src="images/views/1.jpg" alt="Панорамная веранда и виды">
+            <button class="c-arrow c-prev" onclick="slideCard('views', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('views', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 4</span>
+          </div>
+          <h3>Панорамы и веранда</h3>
+          <p>Место для утренних практик, чаепитий и созерцания закатов над рекой и бором.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="bath">
+            <img src="images/bath/1.jpg" alt="Баня на дровах">
+            <button class="c-arrow c-prev" onclick="slideCard('bath', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('bath', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 4</span>
+          </div>
+          <h3>Баня на дровах</h3>
+          <p>Мягкий пар, берёзовые веники, травяной чай и выход на свежий воздух.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="river">
+            <img src="images/river/1.jpg" alt="Река и лес">
+            <button class="c-arrow c-prev" onclick="slideCard('river', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('river', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 5</span>
+          </div>
+          <h3>Река и лес</h3>
+          <p>Всего 500 метров до песчаного берега реки Воронеж и тихих троп Усманского бора.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="pool">
+            <img src="images/pool/1.jpg" alt="Бассейн">
+            <button class="c-arrow c-prev" onclick="slideCard('pool', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('pool', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 3</span>
+          </div>
+          <h3>Бассейн</h3>
+          <p>Открытый бассейн на территории для освежающего отдыха в тёплое время года.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="kitchen">
+            <img src="images/kitchen/1.jpg" alt="Летняя кухня и столовая">
+            <button class="c-arrow c-prev" onclick="slideCard('kitchen', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('kitchen', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 8</span>
+          </div>
+          <h3>Летняя кухня и столовая</h3>
+          <p>Оборудованная кухня под навесом, обеденная зона под шатром и место для костра.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="swing">
+            <img src="images/swing/1.jpg" alt="Качели и сад">
+            <button class="c-arrow c-prev" onclick="slideCard('swing', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('swing', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 3</span>
+          </div>
+          <h3>Качели и сад</h3>
+          <p>Уединённые уголки в саду, гамак и качели для неспешного отдыха и чтения.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="territory">
+            <img src="images/territory/1.jpg" alt="Территория и тропинки">
+            <button class="c-arrow c-prev" onclick="slideCard('territory', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('territory', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 7</span>
+          </div>
+          <h3>Участок и тропинки</h3>
+          <p>Продуманный ландшафт, каменные пирамидки, зелень и тихие дорожки по усадьбе.</p>
+        </div>
+
+        <div class="ter-card">
+          <div class="card-slider" data-folder="parking">
+            <img src="images/parking/1.jpg" alt="Парковка и въезд">
+            <button class="c-arrow c-prev" onclick="slideCard('parking', -1)" aria-label="Назад">←</button>
+            <button class="c-arrow c-next" onclick="slideCard('parking', 1)" aria-label="Вперёд">→</button>
+            <span class="c-count">1 / 3</span>
+          </div>
+          <h3>Парковка и въезд</h3>
+          <p>Закрытая территория с удобным заездом и крытой парковкой для автомобилей гостей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="practices" class="dark-gallery-sec" style="border-top: 1px solid var(--border-dark);">
+    <div class="wrap">
+      <span class="kicker kicker-gold">
+      <h2>Практики Дао</h2>
+      <p style="max-width:640px; color:var(--text-light-muted);">Занятия Даоской йогой, Цигун и Тайцзицюань, Целительное Дао — упражнения и медитации. Ознакомительный час бесплатно. Мой опыт обучения и преподавания — более 30 лет.</p>
+      <div class="tags-cloud" id="tagsCloud">
+        <button class="dao-tag active" onclick="selectPractice(0, this)">Тайцзицюань 13 движений — внутренняя структура</button>
+        <button class="dao-tag" onclick="selectPractice(1, this)">Медитации даосов</button>
+        <button class="dao-tag" onclick="selectPractice(2, this)">6 целительных звуков</button>
+        <button class="dao-tag" onclick="selectPractice(3, this)">Внутренняя улыбка</button>
+        <button class="dao-tag" onclick="selectPractice(4, this)">Философские аспекты даосизма</button>
+        <button class="dao-tag" onclick="selectPractice(5, this)">Железная рубашка</button>
+        <button class="dao-tag" onclick="selectPractice(6, this)">Поза обхватывая дерева</button>
+        <button class="dao-tag" onclick="selectPractice(7, this)">Теория энергетических каналов (акупунктура)</button>
+        <button class="dao-tag" onclick="selectPractice(8, this)">Цигун</button>
+        <button class="dao-tag" onclick="selectPractice(9, this)">Крия-йога (индийская традиция)</button>
+
+        <button class="dao-tag" onclick="selectPractice(10, this)">Синтезированная форма Syn Dao</button>
+      </div>
+      <div class="practice-detail-box" id="pracBox">
+        <h4>Тайцзицюань 13 движений — внутренняя структура</h4>
+        <p style="color:var(--text-light-muted); font-size:15px;">Базовая матрица тайцзи: 8 врат (Пэн, Люй, Цзи, Ань, Цай, Ле, Чжоу, Као) и 5 шагов. Учит двигаться из центра без мышечного зажима и чувствовать опору в земле.</p>
+      </div>
+      <div class="practice-price-line">1 000 ₽ — час индивидуально · 500–750 ₽ — в группе</div>
+      <a href="#calc" class="btn-terra">Записаться на занятие</a>
+    </div>
+  </section>
+
+  
+    <section id="notes" class="notes-sec">
+    <div class="wrap">
+      <span class="kicker kicker-terracotta">Заметки, истории и живой диалог</span>
+      <h2>Заметки, главы и обсуждение с Мастером</h2>
+
+      <div class="book-studio">
+        <div class="book-toc">
+          <input type="text" class="toc-search" placeholder="Поиск по главам..." oninput="renderToc(this.value)">
+          <div class="toc-list" id="tocList"></div>
+        </div>
+
+        <div class="note-viewport" id="noteViewport"></div>
+
+        <div class="master-chat">
+          <div class="chat-header">
+            <img src="images/plaque.jpg" alt="Олег Вереха" class="chat-avatar">
+            <div>
+              <div class="chat-title">Обсуждение глав и вопросы</div>
+              <div class="chat-sub">Замечания, споры и ответы Олега Верехи</div>
+            </div>
+          </div>
+
+          <div class="chat-feed" id="chatFeed">
+            <div class="chat-msg guest">
+              <span class="chat-author">Сергей · к Главе 1</span>
+              Олег, интересная мысль про Диалектический Фрактал, но не слишком ли сложно для обычного человека понять выход за пределы противоречий?
+            </div>
+            <div class="chat-msg master">
+              <span class="chat-author">Олег Вереха · Автор</span>
+              Сергей, в теории звучит непросто, а через тело и тишину ума проживается за 15 минут. Поэтому я и разбавляю глубокие главы простыми историями и практикой.
+            </div>
+            <div class="chat-msg guest">
+              <span class="chat-author">Елена · вопрос о практике</span>
+              Жду новую главу! Подскажите, с чего лучше начать чтение и занятия новичку?
+            </div>
+            <div class="chat-msg master">
+              <span class="chat-author">Олег Вереха · Автор</span>
+              Начните с заметок о жизненной силе Ци и утренней суставной гимнастики — всё выстроится само.
+            </div>
+          </div>
+
+          <div class="chat-input-box">
+            <input type="text" id="chatName" class="chat-in" placeholder="Ваше имя">
+            <div class="chat-row">
+              <input type="text" id="chatInput" class="chat-in" placeholder="Ваше замечание или вопрос...">
+              <button type="button" class="chat-send" onclick="postChatMessage('tg')">В TG</button>
+              <button type="button" class="chat-send chat-send-wa" onclick="postChatMessage('wa')">В WA</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<section id="reviews" class="wrap">
+    <span class="kicker kicker-terracotta">Отзывы с Яндекс Карт</span>
+
+    <h2>Так пишут гости</h2>
+    <a href="https://yandex.ru" target="_blank" style="color:var(--terracotta); font-weight:600; text-decoration:underline;">Все отзывы на Яндекс Картах →</a>
+    <div class="reviews-head"><div class="rating-big">4,8</div><div style="color:var(--text-muted);">18 оценок · 17 отзывов</div></div>
+    <div class="reviews-grid">
+      <div class="rev-card"><p>«Спокойствие. Тишина. Красота. Близость к природе. Глубокие беседы с Мастером. Комфортные условия проживания. Отдельное "Спасибо" Олегу за его чуткость и внимательность, желание помочь и поддержать, откровенность и человечность, за глубокие познания в области восточных практик. Уехала с конспектом и намерением практиковать то, что получила за эти несколько дней. Олегу процветания, новых гостей и учеников!»</p><div><div class="rev-author">Ярославна</div><div class="rev-date">24.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Уединенное, необычное тихое место для созерцания и гармонии. Очень красивые виды: лес, поле, река, птицы, летающие вдали. Дом-произведение искусства, с камином, банька, бассейн... необычное место для избранных...»</p><div><div class="rev-author">Дмитрий Филатов</div><div class="rev-date">24.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Замечательное место для отдыха, тихо, красиво, почти на берегу реки Воронеж, интерьер дома и двора это отдельный вид искусства, есть небольшой бассейн, хозяин очень отзывчивый человек, однозначно рекомендую "Dao View"!»</p><div><div class="rev-author">Елена Чурикова</div><div class="rev-date">24.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Очень аутентично, легко и свободно! Зайдет тем кто любит тишину и покой, умиротворение! Также Олег проводит ретриты, ну это отдельная тема! Лично я рекомендую сто процентов!»</p><div><div class="rev-author">Ксения Аникеева</div><div class="rev-date">24.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Отличное место для отдыха любой компанией! Тишина для медитаций. Добродушный хозяин. Приедем ещё обязательно!»</p><div><div class="rev-author">Анастасия К.</div><div class="rev-date">16.05.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Невероятно атмосферное место. Прекрасно подходит для перезагрузки и отдыха. Ездим с мужем постоянно. Огромное рекомендуем кто устал от городской суеты. Всем необходимое имеется как и для активного отдыха так и просто помолчать). Спасибо!»</p><div><div class="rev-author">Ирена К.</div><div class="rev-date">18.10.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Место просто прекрасное для отдыха от городской суеты и шума! Приезжаем сюда с женой уже в первый раз, банька, рыбалка, природа есть все для полной перезагрузки!»</p><div><div class="rev-author">Руслан Хоровинин</div><div class="rev-date">18.10.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Прекрасное место для отдыха от городской суеты! Уютный загородный дом, чудесная атмосфера и всё необходимое для полноценного расслабления. Особое удовольствие — баня, где можно хорошенько попариться и восстановить силы, а также тихий берег, который добавляет отдыху особой шарм. Здесь можно по-настоящему перезагрузиться, насладиться природой и забыть о повседневных заботах.»</p><div><div class="rev-author">Нигина</div><div class="rev-date">08.10.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Очень атмосферно. Были с детьми в мае. Хотелось уединения и тишины – это удалось. Олегу спасибо за гостеприимство. Камни для бани наши энергией прекрасно подведены в месте. Информационный детокс удался. Река в шаговой доступности и вид с холма завораживает. Олег посвятил нас в историю тайчи и показал некоторые интересные практики. Перед отъездом посетили Дворец Ольденбургских. Восхитительно.»</p><div><div class="rev-author">Елена Ермолаева</div><div class="rev-date">03.09.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Отдыхали в этом настоящем райском уголке в июне. Хозяин уютного места Олег, оказался очень отзывчивым человеком. Больше всего впечатлил интерьер. В нём хотелось разглядывать каждую деталь. На улице уютная кухня со всем необходимым, рядом, из которой совсем не хочется уходить. Вечерами особенно уютно. Можно посидеть у костра, либо спуститься в цоколь и погреться у камина. Мы провели здесь пять счастливых дней, и уезжать было невероятно тяжело.»</p><div><div class="rev-author">Miu</div><div class="rev-date">29.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Отдыхала вдвоем с дочкой 12-ти лет. Все понравилось: отличное расположение и вид из окна, доброжелательный хозяин, оригинальный интерьер, тишина и покой. Дочку было не вытащить из бассейна, хотя мы приехали далеко не в самую жаркую погоду. Однозначно рекомендую»</p><div><div class="rev-author">Натали</div><div class="rev-date">28.08.2026 · Яндекс Карты</div></div></div>
+
+      <div class="rev-card"><p>«Все сделано с душой - внутри много дерева и интересных предметов, снаружи - камни, продуманные зоны. Тихо, просторно, атмосфера светлая. Хозяин доброжелательный. Баня, вид на зелёные просторы.»</p><div><div class="rev-author">Екатерина В.</div><div class="rev-date">28.08.2026 · Яндекс Карты</div></div></div>
+      <div class="rev-card"><p>«Очень хороший уход от городской суеты, погружение в природу. Тихое место для созерцания. Можно неспешно прогуляться к реке, по лесу. Для жизни есть все. Атмосфера и убранство дома очень тёплые и уютные.»</p><div><div class="rev-author">Ирма Б.</div><div class="rev-date">26.08.2026 · Яндекс Карты</div></div></div>
+    </div>
+  </section>
+
+  <section id="rules" class="wrap">
+    <span class="kicker kicker-terracotta">Правила</span>
+    <h2>Тишина — главное правило</h2>
+    <div class="rules-list">
+      <div class="rule-item"><span class="rule-dash">—</span><span>Бронирование — не менее чем за 2 суток до заезда.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>Минимальный договор аренды — 2 суток. Оплата по банку.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>Заезд с 14:30, выезд до 12:00.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>Без животных: заботимся о гостях с аллергией.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>Без шумных вечеринок — у нас правило абсолютной тишины.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>С собой: банные и пляжные принадлежности, плед, тапочки.</span></div>
+      <div class="rule-item"><span class="rule-dash">—</span><span>Хозяин живёт на территории в своей отдельной зоне: тепло, насосы, готовка.</span></div>
+    </div>
+
+    <span class="kicker kicker-terracotta">Вопросы</span>
+    <h2>Частые вопросы</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Можно ли снять дом целиком? <span class="faq-plus">+</span></button><div class="faq-a">Да! Более того, сколько бы вас ни было — один человек, пара или компания друзей — усадьба всегда закрывается только под вас, без подселений и посторонних.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Входит ли питание? <span class="faq-plus">+</span></button><div class="faq-a">В ретрит-программы с Мастером и тариф «Зима под ключ» питание уже включено (завтраки, обеды от Мастера — плов или лагман, китайские чайные церемонии). В летнем формате вы пользуетесь оборудованной летней кухней и зоной барбекю.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Когда баня бесплатно? <span class="faq-plus">+</span></button><div class="faq-a">При бронировании летнего отдыха от 3 суток и более, а также в рамках многодневных ретрит-программ с Мастером растопка бани на дровах входит в подарок.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Можно ли с собакой? <span class="faq-plus">+</span></button><div class="faq-a">К сожалению, размещение с животными невозможно — мы заботимся о гостях с аллергией на шерсть и поддерживаем гипоаллергенную чистоту.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Как забронировать? <span class="faq-plus">+</span></button><div class="faq-a">Выберите формат, даты и часы занятий в калькуляторе ниже и отправьте расчёт в Telegram Олегу (не позднее чем за 2 суток до заезда). Мы подтвердим даты, оформим договор и отправим реквизиты для банковской оплаты.</div></div>
+    </div>
+  </section>
+  <section id="calc" class="calc-sec">
+    <div class="wrap">
+      <span class="kicker kicker-gold">Бронь</span>
+      <h2>Выберите даты — сумма посчитается сразу</h2>
+      <div class="calc-layout">
+        <div>
+          <div class="form-group">
+            <label for="calcFormat">Формат</label>
+            <select id="calcFormat" class="form-ctrl" onchange="recalc()">
+              <option value="retreat_day" data-price="5500" data-per="person_once">Ретрит-день 10:00–18:00 (5 500 ₽ / чел.)</option>
+              <option value="retreat_1" data-price="8500" data-per="person_once">Ретрит 1 ночь / 2 дня (8 500 ₽ / чел.)</option>
+              <option value="retreat_2" data-price="12500" data-per="person_once">Ретрит 2 ночи / 3 дня (12 500 ₽ / чел.)</option>
+              <option value="retreat_3" data-price="17700" data-per="person_once">Ретрит 3 ночи / 4 дня (17 700 ₽ / чел.)</option>
+              <option value="retreat_5" data-price="27500" data-per="person_once">Ретрит 5 ночей / 6 дней (27 500 ₽ / чел.)</option>
+              <option value="room_view" data-price="4900" data-per="night">Лето: Комната «Видовая» (4 900 ₽ / сут.)</option>
+              <option value="room_cozy" data-price="6900" data-per="night">Лето: Комната «Уютная» (6 900 ₽ / сут.)</option>
+              <option value="room_vintage" data-price="8400" data-per="night">Лето: Комната «Винтажная» (8 400 ₽ / сут.)</option>
+              <option value="house_summer" data-price="11500" data-per="night">Лето: Весь дом целиком (11 500 ₽ / сут.)</option>
+              <option value="winter_key" data-price="6900" data-per="night">Зима под ключ с питанием (6 900 ₽ / сут.)</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="calcDate">Дата заезда</label><input type="date" id="calcDate" class="form-ctrl" value="2026-12-12" onchange="recalc()"></div>
+          <div class="form-group" id="nightsWrap" style="display:none;"><label for="calcNights">Количество суток (минимум 2 по договору)</label><input type="number" id="calcNights" class="form-ctrl" value="2" min="2" max="30" oninput="recalc()"></div>
+          <div class="form-group"><label for="calcGuests">Гостей</label><input type="number" id="calcGuests" class="form-ctrl" value="2" min="1" max="10" oninput="recalc()"></div>
+          <div class="form-group"><label for="calcMasterHours">Занятия с Мастером, часов (1 000 ₽ / час)</label><input type="number" id="calcMasterHours" class="form-ctrl" value="0" min="0" max="40" oninput="recalc()"></div>
+          <label class="check-row"><input type="checkbox" id="calcBath" onchange="recalc()"><span>Добавить растопку бани на дровах (+2 500 ₽)</span></label>
+        </div>
+        <div class="receipt-box">
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:var(--text-muted);">Итоговый расчёт</div>
+          <div class="receipt-sum" id="resTotal">11 000 ₽</div>
+          <div class="receipt-line"><span id="resLabel">Ретрит-день · 2 гостя</span><strong id="resSub">11 000 ₽</strong></div>
+          <p class="receipt-note" id="resDetails">Бронирование не менее чем за 2 суток. Официальный договор и оплата по банку.</p>
+                    <div class="book-actions">
+            <a id="tgBookBtn" href="https://t.me" target="_blank" class="btn-terra" style="width:100%;">Отправить заявку в Telegram</a>
+            <div class="book-sub-row">
+              <a id="waBookBtn" href="https://wa.me" target="_blank" class="btn-wa">WhatsApp</a>
+              <a href="tel:+79525599846" class="btn-max" title="Написать в MAX или позвонить по номеру +7 952 559-98-46">MAX / Звонок</a>
+            </div>
+            <button type="button" id="copyBookBtn" class="btn-copy" onclick="copyBookingText()">Скопировать текст заявки</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="road" class="wrap road-grid">
+    <div>
+      <span class="kicker kicker-terracotta">Как доехать</span>
+      <h2>50 км от Воронежа по трассе М4</h2>
+      <p style="font-weight:600; margin-bottom:12px;">Адрес: Воронежская обл., Рамонский район, д. Писаревка, ул. Центральная, 525</p>
+      <ul class="road-list">
+        <li>Выезд из Воронежа в сторону Москвы по платному или бесплатному участку трассы М4 «Дон».</li>
+        <li>Живописная дорога вдоль Усманского бора, 500 метров от усадьбы до песчаного берега реки Воронеж.</li>
+        <li>На территории — крытая парковка на две машины (20 м²).</li>
+      </ul>
+      <p style="font-weight:600;">Телефон Мастера: <a href="tel:+79525599846" style="color:var(--terracotta);">+7 (952) 559-98-46</a></p>
+    </div>
+    <div>
+      <iframe class="map-frame" src="https://yandex.ru" loading="lazy" title="Карта проезда DAO VIEW"></iframe>
+    </div>
+  </section>
+
+  <section class="final-banner">
+    <div class="wrap" style="text-align:center; max-width:680px;">
+      <span class="kicker kicker-gold">DAO VIEW · Ясные просторы</span>
+      <h2>Тишина уже ждёт вас</h2>
+      <p style="margin-bottom:28px; color:#ece6de;">Оставьте суету города за 50 километров и проведите несколько дней в пространстве ясности, живого огня и практики.</p>
+      <a href="#calc" class="btn-terra">Выбрать даты и рассчитать</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;">
+      <div>
+        <div class="brand-footer">道 DAO VIEW · Ясные просторы</div>
+        <p style="font-size:14px;">Ретритный центр Олега Верехи (система Syn.Dao)<br>Воронежская обл., Рамонский р-н, д. Писаревка, ул. Центральная, 525</p>
+      </div>
+      <div style="font-size:14px;">
+        <p style="color:#fff; font-weight:600; margin-bottom:6px;">Контакты</p>
+        <p><a href="tel:+79525599846">+7 (952) 559-98-46</a></p>
+        <p><a id="tgFooterLink" href="https://t.me" target="_blank" style="color:var(--gold);">Telegram: @OlegVerekha</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#calc" class="sticky-cta">Рассчитать стоимость и забронировать</a>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
