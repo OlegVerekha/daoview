@@ -2,11 +2,10 @@ const TELEGRAM_USERNAME = "OlegVerekha";
 const WHATSAPP_PHONE = "79525599846";
 
 function getTgBaseUrl() {
-  return `https://t.me{TELEGRAM_USERNAME.replace('@', '')}`;
+  const cleanUser = TELEGRAM_USERNAME.replace('@', '').trim();
+    return 'https://t.me' + String.fromCharCode(47) + cleanUser;
 }
 
-const tgFooter = document.getElementById('tgFooterLink');
-if (tgFooter) tgFooter.href = getTgBaseUrl();
 
 function toggleMenu() {
   document.getElementById('mobileMenu').classList.toggle('open');
@@ -20,15 +19,16 @@ function openTab(idx, btn) {
 }
 
 const daySchedule = [
-  { t: "10:00", d: "10:00 — Прибытие, утренний приём и согревающий чайный ритуал со сладостями." },
+  { t: "10:00", d: "10:00 — Прибытие, утренний чай или кофе на веранде с видом на пойму реки." },
   { t: "10:30", d: "10:30 — Вводная беседа, настройка внимания и мягкая суставная гимнастика Цигун." },
-  { t: "13:00", d: "13:00 — Горячий авторский обед от Мастера (настоящий плов или домашний лагман)." },
-  { t: "14:30", d: "14:30 — Тихий отдых, прогулка к песчаному берегу реки или созерцание у бассейна." },
-  { t: "15:30", d: "15:30 — Глубокая практика Тайцзицюань 13 движений, медитация и работа с внутренней структурой." },
-  { t: "18:00", d: "18:00 — Жаркая баня на дровах с вениками и травяным сбором." },
-  { t: "Закат", d: "Закат — Чайная церемония на веранде с видом на пойму реки и Усманский бор." },
-  { t: "Вечер", d: "Вечер — Тихие беседы у живого огня в каминной зале и глубокий восстанавливающий сон." }
+  { t: "11:30", d: "11:30 — Глубокая практика Тайцзицюань 13 движений, медитация и работа с внутренней структурой." },
+  { t: "13:00", d: "13:00 — Китайская чайная церемония: пуэр или улун, ответы на вопросы и спокойная беседа." },
+  { t: "14:00", d: "14:00 — Горячий авторский обед от Мастера (настоящий плов или домашний лагман)." },
+  { t: "15:30", d: "15:30 — Личное время гостей: прогулка к песчаному берегу реки Воронеж, Усманский бор или тишина на участке." },
+  { t: "18:00", d: "18:00 — Жаркая баня на дубовых дровах для глубокого прогревания и расслабления." },
+  { t: "Вечер", d: "Вечер — Свободный ритм: самостоятельный ужин в зоне барбекю или на кухне (из привезённых продуктов), беседы у камина и глубокий сон." }
 ];
+
 
 function updateDay(val) {
   const item = daySchedule[Number(val)];
@@ -123,7 +123,7 @@ function recalc() {
   const dateVal = document.getElementById('calcDate').value;
 
   let staySum = (per === 'person_once') ? basePrice * guests : basePrice * nights;
-  let masterSum = masterHours * 1000;
+  let masterSum = masterHours * 1400;
   let bathSum = hasBath ? 2500 : 0;
   let total = staySum + masterSum + bathSum;
 
@@ -247,10 +247,11 @@ function postChatMessage(platform) {
   if (platform === 'tg') {
     window.open(`${getTgBaseUrl()}?text=${encoded}`, '_blank');
   } else if (platform === 'wa') {
-    window.open(`https://wa.me{WHATSAPP_PHONE}?text=${encoded}`, '_blank');
+        window.open('https://wa.me' + String.fromCharCode(47) + WHATSAPP_PHONE + '?text=' + encoded, '_blank');
+
   }
 }
 
 renderToc();
 selectChapter(0);
-s
+

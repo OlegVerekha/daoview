@@ -197,14 +197,15 @@ footer { background: rgba(16, 20, 29, 0.78); }
   .note-viewport { height: 300px; }
   .master-chat { height: 360px; }
 }
-s
+
 
 .note-viewport { padding-top: 14px; }
 .note-viewport-head { align-items: flex-start; padding-bottom: 12px; margin-bottom: 12px; }
 .note-viewport-head .dao-stamp { width: 40px; height: 40px; font-size: 21px; margin-top: 2px; }
 .chat-header { align-items: flex-start; padding-bottom: 12px; margin-bottom: 12px; }
 .chat-avatar { width: 40px; height: 40px; margin-top: 2px; }
-s
+
+.about-visual img:last-child { width: 130px !important; }
 
 
 
