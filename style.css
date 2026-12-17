@@ -206,6 +206,12 @@ footer { background: rgba(16, 20, 29, 0.78); }
 .chat-avatar { width: 40px; height: 40px; margin-top: 2px; }
 
 .about-visual img:last-child { width: 130px !important; }
+/* Показываем только 4 верхних отзыва, остальные прячем */
+.rev-grid > div:nth-child(n+5),
+.reviews-grid > div:nth-child(n+5) {
+  display: none !important;
+}
+
 
 
 

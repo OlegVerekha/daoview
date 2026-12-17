@@ -254,4 +254,66 @@ function postChatMessage(platform) {
 
 renderToc();
 selectChapter(0);
+function sendCalcTo(channel) {
+  const total = document.getElementById('resTotal') ? document.getElementById('resTotal').textContent : '';
+  const label = document.getElementById('resLabel') ? document.getElementById('resLabel').textContent : '';
+  const dateInput = document.getElementById('calcDate');
+  const dateText = (dateInput && dateInput.value) ? dateInput.value.split('-').reverse().join('.') : 'по согласованию';
+
+  const message = [
+    'Здравствуйте, Олег! Заявка с сайта DAO VIEW — Ясные просторы:',
+    '• Выбрано: ' + label,
+    '• Дата заезда: ' + dateText,
+    '• Расчёт: ' + total
+  ].join('\n');
+
+  const encoded = encodeURIComponent(message);
+
+  if (channel === 'tg') {
+    window.open('https://' + 't.me/OlegVerekha?text=' + encoded, '_blank');
+  } else if (channel === 'wa') {
+    window.open('https://' + 'wa.me/79525599846?text=' + encoded, '_blank');
+  } else if (channel === 'max') {
+    if (navigator.clipboard) navigator.clipboard.writeText(message);
+    alert('Текст заявки скопирован! Откройте мессенджер MAX по номеру +7 (952) 559-98-46 и вставьте сообщение.');
+  } else if (channel === 'mail') {
+    window.location.href = 'mailto:domnadrekoj' + String.fromCharCode(64) + 'gmail.' + 'com?subject=' + encodeURIComponent('Заявка с сайта DAO VIEW') + '&body=' + encoded;
+  }
+}
+  (function() {
+  const mapFrame = document.getElementById('yandexMapFrame');
+  if (mapFrame) {
+    mapFrame.src = 'https://' + 'yandex.ru/map-widget/v1/?ll=39.351826%2C52.062620&z=16&pt=39.351826,52.062620,pm2rdm';
+  }
+  const navBtn = document.getElementById('yandexNavBtn');
+  if (navBtn) {
+    navBtn.href = 'https://' + 'yandex.ru/maps/?rtext=~52.062620,39.351826';
+  }
+})();
+const allCalcOptions = Array.from(document.querySelectorAll('#calcFormat option')).map(opt => opt.cloneNode(true));
+
+function switchCalcGroup(mode) {
+  const select = document.getElementById('calcFormat');
+  const btnRetreat = document.getElementById('calcModeRetreat');
+  const btnStay = document.getElementById('calcModeStay');
+  if (!select || !allCalcOptions.length) return;
+
+  select.innerHTML = '';
+  allCalcOptions.forEach(opt => {
+    const isRetreat = opt.value.startsWith('retreat_');
+    if ((mode === 'retreat' && isRetreat) || (mode === 'stay' && !isRetreat)) {
+      select.appendChild(opt.cloneNode(true));
+    }
+  });
+
+  if (btnRetreat && btnStay) {
+    btnRetreat.className = (mode === 'retreat') ? 'btn-terra' : 'btn-copy';
+    btnStay.className = (mode === 'stay') ? 'btn-terra' : 'btn-copy';
+  }
+
+  if (typeof recalc === 'function') recalc();
+}
+
+switchCalcGroup('retreat');
+
 
