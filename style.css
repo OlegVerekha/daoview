@@ -211,6 +211,16 @@ footer { background: rgba(16, 20, 29, 0.78); }
 .reviews-grid > div:nth-child(n+5) {
   display: none !important;
 }
+@media (max-width: 768px) {
+  #master .wrap {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+  #master img {
+    height: 340px !important;
+  }
+}
+
 
 
 
