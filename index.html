@@ -508,7 +508,9 @@
           <div class="form-group"><label for="calcDate">Дата заезда</label><input type="date" id="calcDate" class="form-ctrl" value="2026-12-12" onchange="recalc()"></div>
           <div class="form-group" id="nightsWrap" style="display:none;"><label for="calcNights">Количество суток (минимум 2 по договору)</label><input type="number" id="calcNights" class="form-ctrl" value="2" min="2" max="30" oninput="recalc()"></div>
           <div class="form-group"><label for="calcGuests">Гостей</label><input type="number" id="calcGuests" class="form-ctrl" value="2" min="1" max="10" oninput="recalc()"></div>
-          <div class="form-group"><label for="calcMasterHours">Занятия с Мастером, часов (1 400 ₽ / час)</label><input type="number" id="calcMasterHours" class="form-ctrl" value="0" min="0" max="40" oninput="recalc()"></div>
+          <div class="form-group">      <label for="calcMasterHours">Дополнительные занятия с Мастером, часов (1 400 ₽ / час · в ретритах уже включены)</label>
+      <input type="number" id="calcMasterHours" class="form-ctrl" value="0" min="0" max="20" oninput="recalc()">
+</div>
           <label class="check-row"><input type="checkbox" id="calcBath" onchange="recalc()"><span><span>Дополнительная растопка бани (+2 500 ₽ · в ретритах и при проживании от 2 суток уже включена)</span>
 </span></label>
         </div>
