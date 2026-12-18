@@ -315,5 +315,12 @@ function switchCalcGroup(mode) {
 }
 
 switchCalcGroup('retreat');
+window.addEventListener('scroll', function() {
+  const topBtn = document.getElementById('scrollTopBtn');
+  if (topBtn) {
+    topBtn.style.display = (window.scrollY > 500) ? 'block' : 'none';
+  }
+});
+
 
 

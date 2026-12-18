@@ -44,8 +44,8 @@
       <h1>DAO VIEW — Ясные просторы</h1>
       <p>Ретритный центр Олега Вереха. Тишина соснового бора, панорама реки Воронеж, глубокие практики цигун и тайцзицюань 13 движений, баня на дровах и живое общение.</p>
       <div class="btn-row">
-        <a href="#calc" class="btn-terra">Рассчитать поездку</a>
-        <a href="#prices" class="btn-ghost">Смотреть форматы 2027</a>
+       
+        <a href="#prices" class="btn-ghost">Смотреть форматы отдыха</a>
       </div>
     </div>
   </section>
@@ -451,19 +451,20 @@
         <div class="price-row"><div class="price-row-title"><strong>Ретрит 5 ночей / 6 дней</strong><span class="price-row-sub">Максимальное восстановление тела и сознания</span></div><div class="price-row-val">27 000 ₽ / чел.</div></div>
         <a href="#calc" class="btn-dark-solid">Рассчитать в калькуляторе</a>
       </div>
-
       <div class="format-panel">
-                <div style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.75; margin: 10px 0 6px;">Тёплый сезон (Лето) · питание самостоятельное</div>
-        <div class="price-row"><div class="price-row-title"><strong>Комната «Видовая»</strong><span class="price-row-sub">1 гость</span></div><div class="price-row-val">4 900 ₽ / сут.</div></div>
-        <div class="price-row"><div class="price-row-title"><strong>Комната «Уютная»</strong><span class="price-row-sub">До 2 гостей</span></div><div class="price-row-val">5 900 ₽ / сут.</div></div>
+
+             <div style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.75; margin: 10px 0 6px;">Тёплый сезон (Лето) · питание самостоятельное</div>
+        <div class="price-row"><div class="price-row-title"><strong>Комната «Видовая»</strong><span class="price-row-sub">1 гость</span></div><div class="price-row-val">3 900 ₽ / сут.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Комната «Уютная»</strong><span class="price-row-sub">До 2 гостей</span></div><div class="price-row-val">4 900 ₽ / сут.</div></div>
         <div class="price-row"><div class="price-row-title"><strong>Комната «Винтажная»</strong><span class="price-row-sub">До 3 гостей</span></div><div class="price-row-val">6 900 ₽ / сут.</div></div>
-        <div class="price-row"><div class="price-row-title"><strong>Весь дом целиком</strong><span class="price-row-sub">До 9 гостей</span></div><div class="price-row-val">11 500 ₽ / сут.</div></div>
+        <div class="price-row"><div class="price-row-title"><strong>Весь дом целиком</strong><span class="price-row-sub">До 9 гостей (6 осн. + 3 доп. места)</span></div><div class="price-row-val">11 500 ₽ / сут.</div></div>
 
         <div style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em; opacity:0.75; margin: 20px 0 6px;">Холодный сезон (Зима) · вся усадьба под вас + обед</div>
         <div class="price-row"><div class="price-row-title"><strong>Комната «Видовая»</strong><span class="price-row-sub">1 гость</span></div><div class="price-row-val">4 900 ₽ / сут.</div></div>
         <div class="price-row"><div class="price-row-title"><strong>Комната «Уютная»</strong><span class="price-row-sub">До 2 гостей</span></div><div class="price-row-val">5 900 ₽ / сут.</div></div>
         <div class="price-row"><div class="price-row-title"><strong>2 комнаты: «Видовая» + «Уютная»</strong><span class="price-row-sub">До 3 гостей</span></div><div class="price-row-val">11 800 ₽ / сут.</div></div>
         <a href="#calc" class="btn-dark-solid">Рассчитать проживание</a>
+
 
       </div>
                 <div class="format-panel">
@@ -486,20 +487,21 @@
   <button type="button" id="calcModeRetreat" onclick="switchCalcGroup('retreat')" class="btn-terra" style="flex:1; padding:10px 14px; font-size:0.9rem;">1. Ретриты с практиками</button>
   <button type="button" id="calcModeStay" onclick="switchCalcGroup('stay')" class="btn-copy" style="flex:1; padding:10px 14px; font-size:0.9rem;">2. Тихий отдых в доме</button>
 </div>
-<label for="calcFormat">Формат</label>
+<label for="calcFormat">Формат</label>s
             <select id="calcFormat" class="form-ctrl" onchange="recalc()">
               <option value="retreat_day" data-price="6500" data-per="person_once">Ретрит-день 10:00–18:00 (6 500 ₽ / чел.)</option>
               <option value="retreat_1" data-price="8500" data-per="person_once">Ретрит 1 ночь / 2 дня (8 500 ₽ / чел.)</option>
               <option value="retreat_2" data-price="12500" data-per="person_once">Ретрит 2 ночи / 3 дня (12 500 ₽ / чел.)</option>
               <option value="retreat_3" data-price="17500" data-per="person_once">Ретрит 3 ночи / 4 дня (17 500 ₽ / чел.)</option>
               <option value="retreat_5" data-price="27000" data-per="person_once">Ретрит 5 ночей / 6 дней (27 000 ₽ / чел.)</option>
-                     <option value="room_view_summer" data-price="4900" data-per="night">Лето: Комната «Видовая» (1 гость) — 4 900 ₽ / сут.</option>
-        <option value="room_cozy_summer" data-price="5900" data-per="night">Лето: Комната «Уютная» (до 2 гостей) — 5 900 ₽ / сут.</option>
+                             <option value="room_view_summer" data-price="3900" data-per="night">Лето: Комната «Видовая» (1 гость) — 3 900 ₽ / сут.</option>
+        <option value="room_cozy_summer" data-price="4900" data-per="night">Лето: Комната «Уютная» (до 2 гостей) — 4 900 ₽ / сут.</option>
         <option value="room_vintage_summer" data-price="6900" data-per="night">Лето: Комната «Винтажная» (до 3 гостей) — 6 900 ₽ / сут.</option>
-        <option value="house_summer" data-price="11500" data-per="night">Лето: Весь дом целиком (до 9 гостей) — 11 500 ₽ / сут.</option>
+        <option value="house_summer" data-price="11500" data-per="night">Лето: Весь дом целиком (6 осн. + 3 доп. места) — 11 500 ₽ / сут.</option>
         <option value="room_view_winter" data-price="4900" data-per="night">Зима: Комната «Видовая» (1 гость) — 4 900 ₽ / сут.</option>
         <option value="room_cozy_winter" data-price="5900" data-per="night">Зима: Комната «Уютная» (до 2 гостей) — 5 900 ₽ / сут.</option>
         <option value="winter_two_rooms" data-price="11800" data-per="night">Зима: 2 комнаты «Видовая» + «Уютная» (до 3 гостей) — 11 800 ₽ / сут.</option>
+ 
 
             </select>
           </div>
@@ -550,14 +552,15 @@
 
 
     </div>
-  </section>
+  
+</section>
 
   <section class="final-banner">
     <div class="wrap" style="text-align:center; max-width:680px;">
       <span class="kicker kicker-gold">DAO VIEW · Ясные просторы</span>
       <h2>Тишина уже ждёт вас</h2>
       <p style="margin-bottom:28px; color:#ece6de;">Оставьте суету города за 50 километров и проведите несколько дней в пространстве ясности, живого огня и практики.</p>
-      <a href="#calc" class="btn-terra">Выбрать даты и рассчитать</a>
+      
     </div>
   </section>
 
@@ -577,6 +580,8 @@
 
   <a href="#calc" class="sticky-cta">Рассчитать стоимость и забронировать</a>
   <script src="script.js"></script>
+<button type="button" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Наверх" style="display:none; position:fixed; right:18px; bottom:74px; z-index:990; width:42px; height:42px; border-radius:50%; border:1px solid rgba(0,0,0,0.12); background:rgba(255,255,255,0.9); color:#2c352d; font-size:20px; line-height:1; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.12);">↑</button>
+
 </body>
 </html>
 
