@@ -74,7 +74,9 @@ const folderCounts = {
   "kitchen": 8,
   "swing": 3,
   "territory": 7,
-  "parking": 3
+  "parking": 3,
+  "winter": 5
+
 };
 
 const sliderState = {};

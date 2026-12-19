@@ -239,6 +239,13 @@ footer { background: rgba(16, 20, 29, 0.78); }
     line-height: 1.3 !important;
   }
 }
+section div.ter-card:last-child {
+  grid-column: span 1 !important;
+  width: 100% !important;
+}
+
+
+
 
 
 
