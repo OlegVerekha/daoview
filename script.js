@@ -273,9 +273,12 @@ function sendCalcTo(channel) {
     window.open('https://' + 't.me/OlegVerekha?text=' + encoded, '_blank');
   } else if (channel === 'wa') {
     window.open('https://' + 'wa.me/79525599846?text=' + encoded, '_blank');
-  } else if (channel === 'max') {
+    } else if (channel === 'max') {
     if (navigator.clipboard) navigator.clipboard.writeText(message);
-    alert('Текст заявки скопирован! Откройте мессенджер MAX по номеру +7 (952) 559-98-46 и вставьте сообщение.');
+        const maxProfile = 'https://max.ru' + '/u/f9LHodD0cOInu_OhzUifW4-QxDBnRTCAgBvvWkD1vqHtmvzuTxK92skpqt0';
+    window.open(maxProfile, '_blank');
+
+
   } else if (channel === 'mail') {
     window.location.href = 'mailto:domnadrekoj' + String.fromCharCode(64) + 'gmail.' + 'com?subject=' + encodeURIComponent('Заявка с сайта DAO VIEW') + '&body=' + encoded;
   }

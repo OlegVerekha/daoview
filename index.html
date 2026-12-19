@@ -23,6 +23,8 @@
       <a href="#rooms">Проживание</a>
       <a href="#practices">Практики</a>
       <a href="#reviews">Отзывы</a>
+      <a href="#calc">Калькулятор</a>
+
       <a href="#road">Как доехать</a>
     </nav>
     <button class="burger" onclick="toggleMenu()" aria-label="Меню">☰</button>
@@ -86,7 +88,8 @@
       <h2 style="margin-bottom: 14px;">Олег Вереха — ваш проводник к здоровью</h2>
            <p style="margin-bottom: 12px;">Более 34 лет я изучаю и преподаю восточные оздоровительные практики. Поиск системного подхода к здоровью привёл меня к мастерам в Индии и Китае. Соединив Цигун, Тайцзицюань и Крия-йогу, я выстроил систему, благодаря которой уже более 30 лет обхожусь без врачей и лекарств.</p>
            <p style="margin-bottom: 18px;">Сегодня я делюсь с вами авторской системой <strong>Syn.Dao</strong> — синтезом даосских и индийских практик восстановления. Эти понятные и проверенные инструменты помогают каждому укрепить тело, снять накопившееся напряжение и вернуть ясность ума.</p>
-      <a href="#" onclick="window.open('https://' + 't.me/OlegVerekha?text=' + encodeURIComponent('Здравствуйте, Олег! Хочу записаться на онлайн-консультацию (Телемост / Telegram).'), '_blank'); return false;" class="btn" style="background: var(--terracotta); color: #fff;">Записаться на онлайн-консультацию (Телемост / Telegram)</a>
+           <a href="#" onclick="window.open('https://' + 't.me/OlegVerekha?text=' + encodeURIComponent('Здравствуйте, Олег! Хочу записаться на онлайн-консультацию (Телемост / Telegram).'), '_blank'); return false;" class="btn-terra" style="display:inline-block;">Записаться на онлайн-консультацию (Телемост / Telegram)</a>
+
 
     </div>
   </div>
@@ -316,61 +319,8 @@
   </section>
 
   
-    <section id="notes" class="notes-sec">
-    <div class="wrap">
-      <span class="kicker kicker-terracotta">Заметки, истории и живой диалог</span>
-      <h2>Заметки, главы и обсуждение с Мастером</h2>
-
-      <div class="book-studio">
-        <div class="book-toc">
-          <input type="text" class="toc-search" placeholder="Поиск по главам..." oninput="renderToc(this.value)">
-          <div class="toc-list" id="tocList"></div>
-        </div>
-
-        <div class="note-viewport" id="noteViewport"></div>
-
-        <div class="master-chat">
-          <div class="chat-header">
-            <img src="images/plaque.jpg" alt="Олег Вереха" class="chat-avatar">
-            <div>
-              <div class="chat-title">Обсуждение глав и вопросы</div>
-              <div class="chat-sub">Замечания, споры и ответы Олега Вереха</div>
-
-            </div>
-          </div>
-
-          <div class="chat-feed" id="chatFeed">
-            <div class="chat-msg guest">
-              <span class="chat-author">Сергей · к Главе 1</span>
-              Олег, интересная мысль про Диалектический Фрактал, но не слишком ли сложно для обычного человека понять выход за пределы противоречий?
-            </div>
-            <div class="chat-msg master">
-              <span class="chat-author">Олег Вереха · Автор</span>
-              Сергей, в теории звучит непросто, а через тело и тишину ума проживается за 15 минут. Поэтому я и разбавляю глубокие главы простыми историями и практикой.
-            </div>
-            <div class="chat-msg guest">
-              <span class="chat-author">Елена · вопрос о практике</span>
-              Жду новую главу! Подскажите, с чего лучше начать чтение и занятия новичку?
-            </div>
-            <div class="chat-msg master">
-              <span class="chat-author">Олег Вереха · Автор</span>
-              Начните с заметок о жизненной силе Ци и утренней суставной гимнастики — всё выстроится само.
-            </div>
-          </div>
-
-          <div class="chat-input-box">
-            <input type="text" id="chatName" class="chat-in" placeholder="Ваше имя">
-            <div class="chat-row">
-              <input type="text" id="chatInput" class="chat-in" placeholder="Ваше замечание или вопрос...">
-              <button type="button" class="chat-send" onclick="postChatMessage('tg')">В TG</button>
-              <button type="button" class="chat-send chat-send-wa" onclick="postChatMessage('wa')">В WA</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+    
+           
   <section id="day" class="wrap" style="padding-top: 20px;">
     <span class="kicker kicker-terracotta">Ритм пространства</span>
     <h2>Как проходит день в DAO VIEW</h2>
@@ -548,9 +498,14 @@
     </div>
     
               
-      <div><iframe id="yandexMapFrame" class="map-frame" src="" frameborder="0" allowfullscreen="true"></iframe>
+         <div><iframe id="yandexMapFrame" class="map-frame" src="" frameborder="0" allowfullscreen="true"></iframe>
+
       <a id="yandexNavBtn" href="#" target="_blank" class="btn-terra" style="margin-top: 12px; display: inline-block; width: 100%; text-align: center;">Открыть маршрут в Яндекс Навигаторе</a>
     
+      <script>
+        document.getElementById('yandexMapFrame').src = 'https://yandex.ru' + '/map-widget/v1/?ll=39.351826%2C52.062620&z=16&pt=39.351826,52.062620,pm2rdm';
+        document.getElementById('yandexNavBtn').href = 'https://yandex.ru' + '/maps/?rtext=~52.062620,39.351826';
+      </script>
 
 
     </div>
@@ -565,6 +520,26 @@
       
     </div>
   </section>
+<section id="notes" style="background: #2c352d; color: #f4efe8; padding: 22px 0; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08);">
+  <div class="wrap">
+    <details>
+      <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+        <div>
+          <span style="display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #d8a48f; margin-bottom: 4px;">Размышления и философия · Система Syn.Dao</span>
+          <strong style="font-size: 1.25rem; font-weight: 600; color: #f4efe8;">Заметки и эссе Мастера</strong>
+        </div>
+        <span style="padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(244,239,232,0.3); font-size: 0.9rem; color: #f4efe8; white-space: nowrap;">Открыть для чтения ▾</span>
+      </summary>
+      <div class="book-studio book-studio-2col" style="margin-top: 24px; color: #1f241f;">
+        <div class="book-toc">
+          <input type="text" class="toc-search" placeholder="Поиск по заметкам..." oninput="renderToc(this.value)">
+          <div class="toc-list" id="tocList"></div>
+        </div>
+        <div class="note-viewport" id="noteViewport"></div>
+      </div>
+    </details>
+  </div>
+</section>
 
   <footer>
     <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;">
@@ -575,7 +550,8 @@
       <div style="font-size:14px;">
         <p style="color:#fff; font-weight:600; margin-bottom:6px;">Контакты</p>
         <p><a href="tel:+79525599846">+7 (952) 559-98-46</a></p>
-        <p><a id="tgFooterLink" href="https://t.me" target="_blank" style="color:var(--gold);">Telegram: @OlegVerekha</a></p>
+        <p><a id="tgFooterLink" href="#" onclick="window.open('https://' + 't.me/OlegVerekha', '_blank'); return false;" style="color:var(--gold);">Telegram: @OlegVerekha</a></p>
+
       </div>
     </div>
   </footer>

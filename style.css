@@ -220,6 +220,15 @@ footer { background: rgba(16, 20, 29, 0.78); }
     height: 340px !important;
   }
 }
+.book-studio-2col {
+  grid-template-columns: 280px 1fr !important;
+}
+@media (max-width: 768px) {
+  .book-studio-2col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 
 
 
