@@ -259,12 +259,15 @@ section div.ter-card:last-child {
 @media (max-width: 768px) {
   .master-grid {
     display: flex !important;
-    flex-direction: column-reverse !important;
-    gap: 24px !important;
+    flex-direction: column !important;
+    gap: 18px !important;
   }
   .master-grid > div {
-    width: 100% !important;
+    display: contents !important;
   }
+  .master-photo-box { order: 2 !important; }
+  .master-text-box { order: 3 !important; }
+  .master-btns { order: 4 !important; }
 }
 
 
