@@ -256,6 +256,16 @@ section div.ter-card:last-child {
     text-align: center !important;
   }
 }
+@media (max-width: 768px) {
+  .master-grid {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    gap: 24px !important;
+  }
+  .master-grid > div {
+    width: 100% !important;
+  }
+}
 
 
 
