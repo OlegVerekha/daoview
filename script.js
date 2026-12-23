@@ -119,7 +119,29 @@ function recalc() {
   const nightsWrap = document.getElementById('nightsWrap');
   nightsWrap.style.display = (per === 'night') ? 'block' : 'none';
   const nights = Math.max(2, Number(document.getElementById('calcNights').value) || 2);
-  const guests = Math.max(1, Number(document.getElementById('calcGuests').value) || 1);
+    const guestsInput = document.getElementById('calcGuests');
+  const val = opt.value || '';
+  const dStr = document.getElementById('calcDate').value;
+    let isWinter = false;
+  if (dStr) {
+    const dt = new Date(dStr);
+    const md = (dt.getMonth() + 1) * 100 + dt.getDate();
+    isWinter = (md >= 1015 || md <= 415);
+  }
+
+ 
+  
+  const txt = (opt.text || '').toLowerCase();
+  let maxG = 6;
+  if (txt.includes('видовая') && !txt.includes('уютная')) maxG = 1;
+  else if (txt.includes('уютная') && !txt.includes('видовая')) maxG = 2;
+  else if (txt.includes('винтажная') || txt.includes('2 комнаты')) maxG = 3;
+  else if (txt.includes('ретрит') && txt.includes('ноч') && isWinter) maxG = 3;
+guestsInput.max = maxG;
+
+  if (Number(guestsInput.value) > maxG) guestsInput.value = maxG;
+  const guests = Math.max(1, Number(guestsInput.value) || 1);
+
   const masterHours = Math.max(0, Number(document.getElementById('calcMasterHours').value) || 0);
   const hasBath = document.getElementById('calcBath').checked;
   const dateVal = document.getElementById('calcDate').value;
