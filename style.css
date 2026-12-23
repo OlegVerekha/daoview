@@ -244,6 +244,18 @@ section div.ter-card:last-child {
   width: 100% !important;
 }
 
+.master-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .master-btns a {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
 
 
 
