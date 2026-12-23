@@ -78,25 +78,31 @@
     </div>
   </section>
 <style>
+.master-mob-head { display: none; }
 @media (max-width: 768px) {
-  #master .master-grid { display: flex !important; flex-direction: column !important; gap: 18px !important; }
-    #master .master-grid > div:last-child { display: contents !important; }
-
-  #master .master-photo-box { order: 2 !important; }
-  #master .master-text-box { order: 3 !important; }
-  #master .master-btns { order: 4 !important; }
+  .master-mob-head { display: block !important; margin-bottom: 16px; }
+  .master-desk-head { display: none !important; }
 }
 </style>
 
+
   <section id="master" style="padding: 64px 0; background: #e5ebe0;">
   <div class="wrap master-grid" style="display: grid; grid-template-columns: minmax(300px, 380px) 1fr; gap: 36px; align-items: center;">
+<div class="master-mob-head">
+  <span class="kicker">Основатель и Мастер · Система Syn.Dao</span>
+  <h2 style="margin-bottom: 0;">Олег Вереха — ваш проводник к здоровью</h2>
+</div>
+
     <div class="master-photo-box">
 
       <img src="images/author.jpg" alt="Олег Вереха" style="width: 100%; height: 410px; object-fit: cover; object-position: center top; border-radius: 12px; box-shadow: 0 10px 26px rgba(0,0,0,0.12); display: block;">
     </div>
     <div>
+<div class="master-desk-head">
+
       <span class="kicker">Основатель и Мастер · Система Syn.Dao</span>
       <h2 style="margin-bottom: 14px;">Олег Вереха — ваш проводник к здоровью</h2>
+</div>
 <div class="master-text-box">
 
            <p style="margin-bottom: 12px;">Более 34 лет я изучаю и преподаю восточные оздоровительные практики. Поиск системного подхода к здоровью привёл меня к мастерам в Индии и Китае. Соединив Цигун, Тайцзицюань и Крия-йогу, я выстроил систему, благодаря которой уже более 30 лет обхожусь без врачей и лекарств.</p>
