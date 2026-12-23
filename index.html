@@ -80,7 +80,8 @@
 <style>
 @media (max-width: 768px) {
   #master .master-grid { display: flex !important; flex-direction: column !important; gap: 18px !important; }
-  #master .master-grid > div { display: contents !important; }
+    #master .master-grid > div:last-child { display: contents !important; }
+
   #master .master-photo-box { order: 2 !important; }
   #master .master-text-box { order: 3 !important; }
   #master .master-btns { order: 4 !important; }
