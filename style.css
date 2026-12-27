@@ -275,6 +275,21 @@ section div.ter-card:last-child {
   border: 1px solid rgba(255, 255, 255, 0.35) !important;
   background: transparent !important;
 }
+/* Исправление для iPhone (Safari): цвет вопросов и ширина поля даты */
+.faq-question,
+.faq-item button,
+summary {
+  color: #1f2421 !important;
+  -webkit-text-fill-color: #1f2421 !important;
+}
+
+input[type="date"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  -webkit-appearance: none;
+}
 
 
 
