@@ -534,6 +534,31 @@
     <div class="wrap">
       <span class="kicker kicker-gold">Бронь</span>
       <h2>Выберите даты — сумма посчитается сразу</h2>
+<!-- Блок особых условий (светлый текст на тёмном фоне раздела Бронь) -->
+<div style="margin: 0 0 22px 0;">
+
+  <details style="padding: 14px 0; cursor: pointer; color: #f4efe8;">
+    <summary style="font-weight: 500; font-size: 16px; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #f4efe8 !important; -webkit-text-fill-color: #f4efe8 !important;">
+      <span><span style="color: #d8a48f; margin-right: 8px;">✦</span>Особые условия: скидки и программа «В своём кругу»</span>
+      <span style="font-size: 20px; font-weight: 400; color: #d8a48f !important; -webkit-text-fill-color: #d8a48f !important; white-space: nowrap;">+</span>
+    </summary>
+    <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(244,239,232,0.14); font-size: 15px; line-height: 1.6; cursor: default; color: #ece6de; max-width: 780px;">
+      <p style="margin: 0 0 10px 0;"><strong style="color: #ffffff;">1. Для постоянных гостей — скидка 15%</strong> на повторный приезд в усадьбу.</p>
+      <p style="margin: 0 0 6px 0;"><strong style="color: #ffffff;">2. Программа «В своём кругу» (на ретриты с Мастером, если вы привозите друзей, которые едут в DAO VIEW впервые):</strong></p>
+      <ul style="margin: 0 0 12px 18px; padding: 0;">
+        <li><strong style="color: #ffffff;">Вдвоём (вы + 1 новый гость)</strong> — ваше участие <strong style="color: #d8a48f;">со скидкой 50%</strong>.</li>
+        <li><strong style="color: #ffffff;">Втроём (вы + 2 новых гостя)</strong> — ваше участие <strong style="color: #d8a48f;">бесплатно (в подарок)</strong>.</li>
+      </ul>
+      <p style="margin: 0; opacity: 0.9;">
+
+        <strong style="color: #ffffff;">Правила:</strong> условия действуют только при прямом бронировании через сайт daoview.ru, ВКонтакте или Telegram, не суммируются между собой и фиксируются после предоплаты по договору. При повторных приездах той же компании для всех участников действует скидка 15% как для постоянных гостей.
+      </p>
+    </div>
+  </details>
+</div>
+
+
+
       <div class="calc-layout">
         <div>
           <div class="form-group">
@@ -623,16 +648,18 @@
       
     </div>
   </section>
-<section id="notes" style="background: #2c352d; color: #f4efe8; padding: 22px 0; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08);">
-  <div class="wrap">
-    <details>
-      <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
-        <div>
-          <span style="display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #d8a48f; margin-bottom: 4px;">Размышления и философия · Система Syn.Dao</span>
-          <strong style="font-size: 1.25rem; font-weight: 600; color: #f4efe8;">Заметки и эссе Мастера</strong>
-        </div>
-        <span style="padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(244,239,232,0.3); font-size: 0.9rem; color: #f4efe8; white-space: nowrap;">Открыть для чтения ▾</span>
-      </summary>
+<section id="notes" style="background: #233326; color: #f4efe8; padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08);">
+<div class="wrap">
+<details>
+  <summary style="list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #f4efe8 !important; -webkit-text-fill-color: #f4efe8 !important;">
+    <div>
+      <span style="display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #d8a48f !important; -webkit-text-fill-color: #d8a48f !important; margin-bottom: 4px;">Размышления и философия</span>
+      <strong style="font-size: 1.25rem; font-weight: 600; color: #f4efe8 !important; -webkit-text-fill-color: #f4efe8 !important;">Заметки и эссе Мастера</strong>
+    </div>
+    <span style="padding: 8px 18px; border-radius: 999px; border: 1px solid rgba(244,239,232,0.35); background: rgba(255,255,255,0.06); font-size: 0.9rem; font-weight: 500; color: #f4efe8 !important; -webkit-text-fill-color: #f4efe8 !important; white-space: nowrap;">Открыть</span>
+  </summary>
+
+
       <div class="book-studio book-studio-2col" style="margin-top: 24px; color: #1f241f;">
         <div class="book-toc">
           <input type="text" class="toc-search" placeholder="Поиск по заметкам..." oninput="renderToc(this.value)">
