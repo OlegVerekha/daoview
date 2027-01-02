@@ -348,6 +348,22 @@ window.addEventListener('scroll', function() {
     topBtn.style.display = (window.scrollY > 500) ? 'block' : 'none';
   }
 });
+document.addEventListener('DOMContentLoaded', () => {
+  const dateInput = document.getElementById('calcDate');
+  if (dateInput) {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+
+    const yyyy = tomorrow.getFullYear();
+    const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+    const dd = String(tomorrow.getDate()).padStart(2, '0');
+
+    const formattedTomorrow = `${yyyy}-${mm}-${dd}`;
+    dateInput.value = formattedTomorrow;
+    dateInput.min = formattedTomorrow;
+    if (typeof recalc === 'function') recalc();
+  }
+});
 
 
 
